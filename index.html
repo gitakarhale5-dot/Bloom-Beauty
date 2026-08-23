@@ -1,4 +1,407 @@
-<h1>
-  index.html
-</h1>
-<a href="index.html"> Home </a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bloom & Beauty | Home</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0px);
+      }
+      50% {
+        transform: translateY(-18px);
+      }
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(35px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes blob {
+      0%, 100% {
+        transform: translate(0, 0) scale(1);
+      }
+      50% {
+        transform: translate(25px, -20px) scale(1.1);
+      }
+    }
+
+    .float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+    .fade-up {
+      animation: fadeUp 1s ease forwards;
+    }
+
+    .blob {
+      animation: blob 7s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+<body class="bg-[#fff9fb] text-[#3b2932]">
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-pink-100">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <a href="index.html" class="text-2xl md:text-3xl font-bold text-[#c85a7d]">
+      Bloom <span class="text-[#e59ab2]">&</span> Beauty 🌷
+    </a>
+
+    <div class="hidden md:flex items-center gap-8 font-medium">
+
+      <a href="index.html"
+         class="text-[#c85a7d]">
+        Home
+      </a>
+
+      <a href="fashion.html"
+         class="hover:text-[#c85a7d] transition">
+        Fashion
+      </a>
+
+      <a href="beauty.html"
+         class="hover:text-[#c85a7d] transition">
+        Beauty
+      </a>
+
+      <a href="lifestyle.html"
+         class="hover:text-[#c85a7d] transition">
+        Lifestyle
+      </a>
+
+      <a href="contact.html"
+         class="hover:text-[#c85a7d] transition">
+        Contact
+      </a>
+
+    </div>
+
+    <a href="fashion.html"
+       class="hidden md:block bg-[#c85a7d] text-white px-6 py-3 rounded-full hover:bg-[#a94466] hover:scale-105 transition shadow-lg shadow-pink-200">
+      Explore ✨
+    </a>
+
+  </div>
+</nav>
+
+
+<!-- HERO -->
+
+<section class="min-h-screen relative overflow-hidden flex items-center pt-24">
+
+  <!-- Background Blobs -->
+
+  <div class="blob absolute w-72 h-72 bg-pink-200 rounded-full blur-3xl opacity-60 -top-20 -left-20"></div>
+
+  <div class="blob absolute w-80 h-80 bg-purple-100 rounded-full blur-3xl opacity-70 bottom-0 right-0"></div>
+
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+
+    <!-- LEFT -->
+
+    <div class="fade-up">
+
+      <p class="text-[#c85a7d] font-semibold tracking-widest uppercase mb-4">
+        ✨ Style • Beauty • Lifestyle
+      </p>
+
+      <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+
+        Bloom Into Your
+
+        <span class="text-[#c85a7d]">
+          Beautiful
+        </span>
+
+        Self 🌷
+
+      </h1>
+
+      <p class="text-gray-600 text-lg leading-8 mt-6 max-w-xl">
+
+        Discover beautiful fashion, inspiring lifestyle ideas
+        and little moments of self-care made just for you.
+
+      </p>
+
+
+      <div class="flex flex-wrap gap-4 mt-8">
+
+        <a href="fashion.html"
+           class="bg-[#c85a7d] text-white px-7 py-4 rounded-full font-semibold hover:bg-[#a94466] hover:-translate-y-1 transition shadow-xl shadow-pink-200">
+
+          Explore Fashion →
+
+        </a>
+
+        <a href="beauty.html"
+           class="border border-[#e7a6b9] px-7 py-4 rounded-full hover:bg-pink-50 transition">
+
+          Beauty Guide 💕
+          
+        </a>
+
+      </div>
+
+
+      <div class="flex gap-8 mt-10">
+
+        <div>
+          <h3 class="text-3xl font-bold text-[#c85a7d]">
+            50+
+          </h3>
+          <p class="text-gray-500 text-sm">
+            Style Ideas
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-[#c85a7d]">
+            30+
+          </h3>
+          <p class="text-gray-500 text-sm">
+            Beauty Tips
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-3xl font-bold text-[#c85a7d]">
+            100%
+          </h3>
+          <p class="text-gray-500 text-sm">
+            Inspiration
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT -->
+
+    <div class="flex justify-center float">
+
+      <div class="relative">
+
+        <div class="absolute -top-6 -right-6 bg-white px-5 py-3 rounded-2xl shadow-xl text-[#c85a7d] font-semibold">
+          🌸 Stay Beautiful
+        </div>
+
+        <div class="w-80 h-[430px] md:w-[390px] md:h-[500px]
+                    rounded-[180px_180px_40px_40px]
+                    bg-gradient-to-br from-pink-200 via-rose-100 to-purple-100
+                    flex items-center justify-center
+                    shadow-2xl shadow-pink-200">
+
+          <div class="text-[150px]">
+            🌷
+          </div>
+
+        </div>
+
+        <div class="absolute -bottom-6 -left-8 bg-white px-6 py-4 rounded-2xl shadow-xl">
+          <p class="text-sm text-gray-500">
+            Your daily reminder
+          </p>
+
+          <p class="font-bold text-[#c85a7d]">
+            You are blooming ✨
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- CATEGORIES -->
+
+<section class="py-24 bg-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+
+      <p class="text-[#c85a7d] font-semibold">
+        DISCOVER
+      </p>
+
+      <h2 class="text-4xl md:text-5xl font-bold mt-3">
+        Explore Your World
+      </h2>
+
+      <p class="text-gray-500 mt-4">
+        Little things that make every day more beautiful.
+      </p>
+
+    </div>
+
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+
+      <a href="fashion.html"
+         class="group bg-[#fff5f8] p-8 rounded-[30px] border border-pink-100 hover:-translate-y-3 transition duration-500">
+
+        <div class="text-6xl group-hover:scale-110 transition">
+          👗
+        </div>
+
+        <h3 class="text-2xl font-bold mt-6">
+          Fashion
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+          Discover elegant looks and beautiful style inspiration.
+        </p>
+
+        <p class="text-[#c85a7d] mt-5 font-semibold">
+          Explore →
+        </p>
+
+      </a>
+
+
+      <a href="beauty.html"
+         class="group bg-[#fff5f8] p-8 rounded-[30px] border border-pink-100 hover:-translate-y-3 transition duration-500">
+
+        <div class="text-6xl group-hover:scale-110 transition">
+          💄
+        </div>
+
+        <h3 class="text-2xl font-bold mt-6">
+          Beauty
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+          Simple beauty inspiration and self-care ideas.
+        </p>
+
+        <p class="text-[#c85a7d] mt-5 font-semibold">
+          Discover →
+        </p>
+
+      </a>
+
+
+      <a href="lifestyle.html"
+         class="group bg-[#fff5f8] p-8 rounded-[30px] border border-pink-100 hover:-translate-y-3 transition duration-500">
+
+        <div class="text-6xl group-hover:scale-110 transition">
+          🧘‍♀️
+        </div>
+
+        <h3 class="text-2xl font-bold mt-6">
+          Lifestyle
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+          Find inspiration for a happier everyday life.
+        </p>
+
+        <p class="text-[#c85a7d] mt-5 font-semibold">
+          Explore →
+        </p>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- QUOTE -->
+
+<section class="py-24 bg-[#c85a7d] text-white text-center">
+
+  <div class="max-w-3xl mx-auto px-6">
+
+    <div class="text-5xl">
+      🌸
+    </div>
+
+    <h2 class="text-4xl md:text-5xl font-bold mt-6">
+      “Let your confidence bloom.”
+    </h2>
+
+    <p class="mt-5 text-pink-100 text-lg">
+      Fashion changes. Beauty evolves. But confidence is always in style.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="bg-[#291d23] text-white py-10">
+
+  <div class="max-w-7xl mx-auto px-6 text-center">
+
+    <h2 class="text-2xl font-bold text-pink-300">
+      Bloom & Beauty 🌷
+    </h2>
+
+    <p class="text-gray-400 mt-3">
+      Style your life. Love yourself. Bloom beautifully.
+    </p>
+
+    <div class="flex justify-center gap-6 mt-6 text-gray-400">
+
+      <a href="fashion.html" class="hover:text-pink-300">
+        Fashion
+      </a>
+
+      <a href="beauty.html" class="hover:text-pink-300">
+        Beauty
+      </a>
+
+      <a href="lifestyle.html" class="hover:text-pink-300">
+        Lifestyle
+      </a>
+
+      <a href="contact.html" class="hover:text-pink-300">
+        Contact
+      </a>
+
+    </div>
+
+    <p class="text-gray-500 text-sm mt-8">
+      © 2026 Bloom & Beauty. Made with 💕
+    </p>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
