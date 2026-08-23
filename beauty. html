@@ -14,9 +14,9 @@
             theme: {
                 extend: {
                     colors: {
-                        pink: "#ec4899",
-                        purple: "#8b5cf6",
-                        rose: "#fb7185"
+                        bloomPink: "#ec4899",
+                        bloomPurple: "#8b5cf6",
+                        bloomRose: "#fb7185"
                     }
                 }
             }
@@ -24,34 +24,25 @@
     </script>
 </head>
 
-<body class="bg-gradient-to-br from-pink-50 via-purple-50 to-rose-50 text-gray-800">
+<body class="bg-pink-50 text-gray-800">
 
 
 <!-- ================= NAVBAR ================= -->
 
-<nav class="sticky top-0 z-50
-            bg-white/80 backdrop-blur-lg
-            shadow-lg">
+<nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-lg">
 
-    <div class="max-w-7xl mx-auto
-                px-6 py-4
-                flex items-center
-                justify-between">
+    <div class="max-w-7xl mx-auto px-6 py-4
+                flex items-center justify-between">
 
         <!-- LOGO -->
 
         <a href="beauty.html"
            class="flex items-center gap-3">
 
-            <div class="w-12 h-12
-                        rounded-full
-                        bg-gradient-to-r
-                        from-pink-500
-                        to-purple-500
-                        flex items-center
-                        justify-center
-                        text-white text-2xl
-                        shadow-lg">
+            <div class="w-12 h-12 rounded-full
+                        bg-gradient-to-r from-pink-500 to-purple-600
+                        flex items-center justify-center
+                        text-white text-2xl shadow-lg">
 
                 🌸
 
@@ -60,11 +51,8 @@
             <div>
 
                 <h1 class="text-2xl font-extrabold
-                           bg-gradient-to-r
-                           from-pink-500
-                           to-purple-600
-                           bg-clip-text
-                           text-transparent">
+                           bg-gradient-to-r from-pink-500 to-purple-600
+                           bg-clip-text text-transparent">
 
                     Bloom & Beauty
 
@@ -81,83 +69,49 @@
 
         <!-- NAVIGATION -->
 
-        <div class="hidden md:flex
-                    items-center gap-8
-                    font-semibold">
+        <div class="hidden md:flex items-center gap-8 font-semibold">
 
             <a href="#home"
-               class="text-pink-500
-                      hover:text-purple-600
-                      transition">
-
+               class="text-pink-500 hover:text-purple-600 transition">
                 Home
-
             </a>
 
             <a href="#services"
-               class="hover:text-pink-500
-                      transition">
-
+               class="hover:text-pink-500 transition">
                 Services
-
             </a>
 
             <a href="#products"
-               class="hover:text-purple-500
-                      transition">
-
+               class="hover:text-purple-500 transition">
                 Products
-
             </a>
 
             <a href="#about"
-               class="hover:text-pink-500
-                      transition">
-
+               class="hover:text-pink-500 transition">
                 About
-
             </a>
 
             <a href="#contact"
-               class="hover:text-purple-500
-                      transition">
-
+               class="hover:text-purple-500 transition">
                 Contact
-
             </a>
 
         </div>
 
 
-        <!-- NAVBAR BUTTON -->
+        <!-- BUTTON -->
 
-        <a href="#services"
+        <a href="#products"
            class="hidden md:block
-                  px-6 py-3
-                  rounded-full
-                  text-white
-                  font-bold
-                  bg-gradient-to-r
-                  from-pink-500
-                  to-purple-600
+                  bg-gradient-to-r from-pink-500 to-purple-600
+                  text-white px-6 py-3
+                  rounded-full font-bold
                   shadow-lg
-                  hover:scale-105
-                  transition">
+                  hover:scale-105 transition">
 
-            Explore ✨
+            Shop Now ✨
 
         </a>
-
-
-        <!-- MOBILE MENU -->
-
-        <button class="md:hidden
-                       text-2xl
-                       text-pink-500">
-
-            ☰
-
-        </button>
 
     </div>
 
@@ -169,13 +123,13 @@
 
 <section id="home"
          class="min-h-[85vh]
-                flex items-center">
+                bg-gradient-to-br
+                from-pink-100
+                via-purple-50
+                to-rose-100">
 
-    <div class="max-w-7xl
-                mx-auto
-                px-6 py-20
-                grid md:grid-cols-2
-                gap-12
+    <div class="max-w-7xl mx-auto px-6 py-20
+                grid md:grid-cols-2 gap-12
                 items-center">
 
 
@@ -184,12 +138,11 @@
         <div>
 
             <span class="inline-block
+                         bg-white
+                         text-pink-600
                          px-5 py-2
                          rounded-full
-                         bg-pink-100
-                         text-pink-600
-                         font-bold
-                         text-sm">
+                         font-bold shadow-sm">
 
                 🌷 Welcome to Bloom & Beauty
 
@@ -198,8 +151,7 @@
 
             <h1 class="text-5xl md:text-7xl
                        font-extrabold
-                       leading-tight
-                       mt-6">
+                       leading-tight mt-6">
 
                 Discover Your
 
@@ -218,33 +170,26 @@
             </h1>
 
 
-            <p class="text-lg
-                      text-gray-600
-                      mt-6
-                      max-w-xl
-                      leading-relaxed">
+            <p class="text-lg text-gray-600
+                      mt-6 max-w-xl leading-8">
 
-                Beauty is not about being perfect.
-                It's about feeling confident,
-                beautiful and comfortable in your
-                own style.
+                Explore beauty products, skincare,
+                haircare and makeup ideas that help
+                you feel confident and beautiful.
 
             </p>
 
 
-            <!-- BUTTONS -->
-
-            <div class="flex flex-wrap
-                        gap-4 mt-8">
+            <div class="flex flex-wrap gap-4 mt-8">
 
                 <a href="#services"
-                   class="px-8 py-4
-                          rounded-full
-                          text-white
-                          font-bold
-                          bg-gradient-to-r
+                   class="bg-gradient-to-r
                           from-pink-500
                           to-purple-600
+                          text-white
+                          px-8 py-4
+                          rounded-full
+                          font-bold
                           shadow-xl
                           hover:scale-105
                           transition">
@@ -253,14 +198,12 @@
 
                 </a>
 
-
                 <a href="#products"
-                   class="px-8 py-4
-                          rounded-full
-                          bg-white
-                          border-2
-                          border-pink-200
+                   class="bg-white
+                          border-2 border-pink-200
                           text-pink-600
+                          px-8 py-4
+                          rounded-full
                           font-bold
                           hover:bg-pink-50
                           transition">
@@ -277,50 +220,33 @@
             <div class="flex gap-10 mt-10">
 
                 <div>
-
-                    <h2 class="text-3xl font-bold
-                               text-pink-500">
-
+                    <h2 class="text-3xl font-bold text-pink-500">
                         10K+
-
                     </h2>
 
                     <p class="text-gray-500">
-                        Happy Customers
+                        Customers
                     </p>
-
                 </div>
 
-
                 <div>
-
-                    <h2 class="text-3xl font-bold
-                               text-purple-500">
-
+                    <h2 class="text-3xl font-bold text-purple-500">
                         50+
-
                     </h2>
 
                     <p class="text-gray-500">
-                        Beauty Products
+                        Products
                     </p>
-
                 </div>
 
-
                 <div>
-
-                    <h2 class="text-3xl font-bold
-                               text-rose-500">
-
-                        4.9
-
+                    <h2 class="text-3xl font-bold text-rose-500">
+                        4.9 ⭐
                     </h2>
 
                     <p class="text-gray-500">
-                        Rating ⭐
+                        Rating
                     </p>
-
                 </div>
 
             </div>
@@ -328,40 +254,15 @@
         </div>
 
 
-        <!-- RIGHT BEAUTY CARD -->
+        <!-- RIGHT -->
 
         <div class="relative">
 
-            <div class="absolute
-                        -top-8
-                        -right-5
-                        w-24 h-24
-                        bg-pink-300
-                        rounded-full
-                        blur-2xl
-                        opacity-60">
-            </div>
-
-
-            <div class="absolute
-                        -bottom-8
-                        -left-5
-                        w-32 h-32
-                        bg-purple-300
-                        rounded-full
-                        blur-3xl
-                        opacity-60">
-            </div>
-
-
-            <div class="relative
-                        bg-white/80
-                        backdrop-blur
+            <div class="bg-white
                         rounded-[40px]
-                        p-8
+                        p-7
                         shadow-2xl
-                        border
-                        border-white">
+                        max-w-md mx-auto">
 
                 <div class="h-96
                             rounded-[30px]
@@ -380,17 +281,14 @@
 
                         <h2 class="text-3xl
                                    font-extrabold
-                                   text-pink-600
-                                   mt-5">
+                                   text-pink-600 mt-5">
 
                             Beauty Starts Here
 
                         </h2>
 
-                        <p class="text-gray-600 mt-2">
-
+                        <p class="text-gray-500 mt-2">
                             Glow with confidence ✨
-
                         </p>
 
                     </div>
@@ -410,80 +308,61 @@
 <!-- ================= SERVICES ================= -->
 
 <section id="services"
-         class="py-20 bg-white/70">
+         class="py-20 bg-white">
 
-    <div class="max-w-7xl
-                mx-auto
-                px-6">
-
+    <div class="max-w-7xl mx-auto px-6">
 
         <div class="text-center mb-14">
 
-            <p class="text-pink-500
-                      font-bold">
-
-                OUR BEAUTY SERVICES
-
+            <p class="text-pink-500 font-bold">
+                OUR SERVICES
             </p>
 
-            <h2 class="text-4xl
-                       md:text-5xl
-                       font-extrabold
-                       mt-3">
+            <h2 class="text-4xl md:text-5xl
+                       font-extrabold mt-3">
 
-                Everything You Need
-                <span class="text-purple-500">
-                    to Glow
-                </span>
+                Beauty For Everyone 💖
 
             </h2>
+
+            <p class="text-gray-500 mt-4">
+                Everything you need for your beauty journey.
+            </p>
 
         </div>
 
 
-        <div class="grid md:grid-cols-3
-                    gap-8">
+        <div class="grid md:grid-cols-3 gap-8">
 
 
-            <!-- CARD 1 -->
+            <!-- SERVICE 1 -->
 
             <div class="bg-gradient-to-br
-                        from-pink-100
-                        to-rose-50
-                        rounded-3xl
-                        p-8
+                        from-pink-100 to-rose-50
+                        rounded-3xl p-8
+                        shadow-lg
                         hover:-translate-y-3
-                        transition
-                        duration-300
-                        shadow-lg">
+                        transition duration-300">
 
                 <div class="w-16 h-16
-                            rounded-2xl
                             bg-pink-500
-                            text-white
-                            flex items-center
-                            justify-center
+                            rounded-2xl
+                            flex items-center justify-center
                             text-3xl">
 
                     💆‍♀️
 
                 </div>
 
-                <h3 class="text-2xl
-                           font-bold
-                           mt-6">
-
+                <h3 class="text-2xl font-bold mt-6">
                     Skin Care
-
                 </h3>
 
-                <p class="text-gray-600
-                          mt-3
-                          leading-7">
+                <p class="text-gray-600 mt-3 leading-7">
 
-                    Discover simple skincare
-                    routines designed to keep
-                    your skin fresh and glowing.
+                    Discover skincare routines
+                    and beauty tips for healthy-looking,
+                    glowing skin.
 
                 </p>
 
@@ -498,45 +377,34 @@
             </div>
 
 
-            <!-- CARD 2 -->
+            <!-- SERVICE 2 -->
 
             <div class="bg-gradient-to-br
-                        from-purple-100
-                        to-violet-50
-                        rounded-3xl
-                        p-8
+                        from-purple-100 to-violet-50
+                        rounded-3xl p-8
+                        shadow-lg
                         hover:-translate-y-3
-                        transition
-                        duration-300
-                        shadow-lg">
+                        transition duration-300">
 
                 <div class="w-16 h-16
-                            rounded-2xl
                             bg-purple-500
-                            text-white
-                            flex items-center
-                            justify-center
+                            rounded-2xl
+                            flex items-center justify-center
                             text-3xl">
 
                     💇‍♀️
 
                 </div>
 
-                <h3 class="text-2xl
-                           font-bold
-                           mt-6">
-
+                <h3 class="text-2xl font-bold mt-6">
                     Hair Care
-
                 </h3>
 
-                <p class="text-gray-600
-                          mt-3
-                          leading-7">
+                <p class="text-gray-600 mt-3 leading-7">
 
-                    Explore haircare tips,
-                    products and routines for
-                    healthy-looking hair.
+                    Explore haircare products,
+                    routines and ideas for beautiful
+                    looking hair.
 
                 </p>
 
@@ -551,44 +419,33 @@
             </div>
 
 
-            <!-- CARD 3 -->
+            <!-- SERVICE 3 -->
 
             <div class="bg-gradient-to-br
-                        from-rose-100
-                        to-orange-50
-                        rounded-3xl
-                        p-8
+                        from-rose-100 to-orange-50
+                        rounded-3xl p-8
+                        shadow-lg
                         hover:-translate-y-3
-                        transition
-                        duration-300
-                        shadow-lg">
+                        transition duration-300">
 
                 <div class="w-16 h-16
-                            rounded-2xl
                             bg-rose-500
-                            text-white
-                            flex items-center
-                            justify-center
+                            rounded-2xl
+                            flex items-center justify-center
                             text-3xl">
 
                     💅
 
                 </div>
 
-                <h3 class="text-2xl
-                           font-bold
-                           mt-6">
-
-                    Nail & Makeup
-
+                <h3 class="text-2xl font-bold mt-6">
+                    Makeup & Nails
                 </h3>
 
-                <p class="text-gray-600
-                          mt-3
-                          leading-7">
+                <p class="text-gray-600 mt-3 leading-7">
 
-                    Find creative beauty ideas
-                    and makeup inspiration for
+                    Discover makeup inspiration
+                    and colourful nail ideas for
                     every occasion.
 
                 </p>
@@ -613,10 +470,13 @@
 
 <!-- ================= PRODUCTS ================= -->
 
-<section id="products" class="py-20">
+<section id="products"
+         class="py-20
+                bg-gradient-to-br
+                from-purple-50
+                to-pink-50">
 
-    <div class="max-w-7xl
-                mx-auto px-6">
+    <div class="max-w-7xl mx-auto px-6">
 
         <div class="text-center mb-14">
 
@@ -624,10 +484,10 @@
                 BEAUTY COLLECTION
             </p>
 
-            <h2 class="text-4xl
+            <h2 class="text-4xl md:text-5xl
                        font-extrabold mt-3">
 
-                Our Favourite Picks 💖
+                Our Popular Products 🌸
 
             </h2>
 
@@ -635,18 +495,16 @@
 
 
         <div class="grid sm:grid-cols-2
-                    lg:grid-cols-4
-                    gap-6">
+                    lg:grid-cols-4 gap-7">
 
 
-            <!-- PRODUCT -->
+            <!-- PRODUCT 1 -->
 
             <div class="bg-white
-                        rounded-3xl
-                        p-5
+                        rounded-3xl p-5
                         shadow-lg
-                        hover:shadow-2xl
                         hover:-translate-y-2
+                        hover:shadow-2xl
                         transition">
 
                 <div class="h-48
@@ -660,35 +518,28 @@
 
                 </div>
 
-                <h3 class="font-bold
-                           text-xl mt-5">
-
+                <h3 class="text-xl font-bold mt-5">
                     Lip Collection
-
                 </h3>
 
                 <p class="text-gray-500 mt-2">
                     Everyday beauty
                 </p>
 
-                <div class="flex
-                            justify-between
+                <div class="flex justify-between
                             items-center mt-5">
 
-                    <span class="font-bold
-                                 text-pink-500">
-
+                    <span class="text-pink-500
+                                 font-extrabold text-xl">
                         ₹499
-
                     </span>
 
                     <button class="bg-pink-500
                                    text-white
                                    px-4 py-2
-                                   rounded-full">
-
+                                   rounded-full
+                                   font-semibold">
                         View
-
                     </button>
 
                 </div>
@@ -696,14 +547,13 @@
             </div>
 
 
-            <!-- PRODUCT -->
+            <!-- PRODUCT 2 -->
 
             <div class="bg-white
-                        rounded-3xl
-                        p-5
+                        rounded-3xl p-5
                         shadow-lg
-                        hover:shadow-2xl
                         hover:-translate-y-2
+                        hover:shadow-2xl
                         transition">
 
                 <div class="h-48
@@ -717,35 +567,28 @@
 
                 </div>
 
-                <h3 class="font-bold
-                           text-xl mt-5">
-
+                <h3 class="text-xl font-bold mt-5">
                     Glow Serum
-
                 </h3>
 
                 <p class="text-gray-500 mt-2">
-                    Skin care essential
+                    Skincare essential
                 </p>
 
-                <div class="flex
-                            justify-between
+                <div class="flex justify-between
                             items-center mt-5">
 
-                    <span class="font-bold
-                                 text-purple-500">
-
+                    <span class="text-purple-500
+                                 font-extrabold text-xl">
                         ₹699
-
                     </span>
 
                     <button class="bg-purple-500
                                    text-white
                                    px-4 py-2
-                                   rounded-full">
-
+                                   rounded-full
+                                   font-semibold">
                         View
-
                     </button>
 
                 </div>
@@ -753,14 +596,13 @@
             </div>
 
 
-            <!-- PRODUCT -->
+            <!-- PRODUCT 3 -->
 
             <div class="bg-white
-                        rounded-3xl
-                        p-5
+                        rounded-3xl p-5
                         shadow-lg
-                        hover:shadow-2xl
                         hover:-translate-y-2
+                        hover:shadow-2xl
                         transition">
 
                 <div class="h-48
@@ -774,35 +616,28 @@
 
                 </div>
 
-                <h3 class="font-bold
-                           text-xl mt-5">
-
+                <h3 class="text-xl font-bold mt-5">
                     Nail Collection
-
                 </h3>
 
                 <p class="text-gray-500 mt-2">
                     Colourful nails
                 </p>
 
-                <div class="flex
-                            justify-between
+                <div class="flex justify-between
                             items-center mt-5">
 
-                    <span class="font-bold
-                                 text-rose-500">
-
+                    <span class="text-rose-500
+                                 font-extrabold text-xl">
                         ₹399
-
                     </span>
 
                     <button class="bg-rose-500
                                    text-white
                                    px-4 py-2
-                                   rounded-full">
-
+                                   rounded-full
+                                   font-semibold">
                         View
-
                     </button>
 
                 </div>
@@ -810,14 +645,13 @@
             </div>
 
 
-            <!-- PRODUCT -->
+            <!-- PRODUCT 4 -->
 
             <div class="bg-white
-                        rounded-3xl
-                        p-5
+                        rounded-3xl p-5
                         shadow-lg
-                        hover:shadow-2xl
                         hover:-translate-y-2
+                        hover:shadow-2xl
                         transition">
 
                 <div class="h-48
@@ -831,35 +665,28 @@
 
                 </div>
 
-                <h3 class="font-bold
-                           text-xl mt-5">
-
-                    Bloom Kit
-
+                <h3 class="text-xl font-bold mt-5">
+                    Bloom Beauty Kit
                 </h3>
 
                 <p class="text-gray-500 mt-2">
                     Complete beauty kit
                 </p>
 
-                <div class="flex
-                            justify-between
+                <div class="flex justify-between
                             items-center mt-5">
 
-                    <span class="font-bold
-                                 text-orange-500">
-
+                    <span class="text-orange-500
+                                 font-extrabold text-xl">
                         ₹899
-
                     </span>
 
                     <button class="bg-orange-500
                                    text-white
                                    px-4 py-2
-                                   rounded-full">
-
+                                   rounded-full
+                                   font-semibold">
                         View
-
                     </button>
 
                 </div>
@@ -884,32 +711,28 @@
                 text-white">
 
     <div class="max-w-5xl
-                mx-auto
-                px-6
+                mx-auto px-6
                 text-center">
 
         <div class="text-6xl">
             🌸
         </div>
 
-        <h2 class="text-4xl
-                   md:text-5xl
+        <h2 class="text-4xl md:text-5xl
                    font-extrabold mt-5">
 
             Bloom With Confidence
 
         </h2>
 
-        <p class="mt-6
+        <p class="text-lg
                   text-pink-50
-                  text-lg
+                  mt-6
                   leading-8">
 
-            At Bloom & Beauty, we believe beauty
-            is about confidence, creativity and
-            expressing your unique personality.
-            Explore, experiment and let your
-            beauty bloom.
+            At Bloom & Beauty, we believe that
+            beauty is about confidence, creativity
+            and expressing your unique style.
 
         </p>
 
@@ -918,10 +741,10 @@
                   mt-8
                   bg-white
                   text-pink-600
-                  px-8 py-3
+                  px-8 py-4
                   rounded-full
                   font-bold
-                  hover:bg-pink-50
+                  hover:scale-105
                   transition">
 
             Join Our Beauty Community ✨
@@ -939,35 +762,32 @@
 <section id="contact"
          class="py-20 bg-white">
 
-    <div class="max-w-4xl
-                mx-auto px-6
-                text-center">
+    <div class="max-w-4xl mx-auto px-6">
 
-        <p class="text-pink-500 font-bold">
-            GET IN TOUCH
-        </p>
+        <div class="text-center">
 
-        <h2 class="text-4xl
-                   font-extrabold mt-3">
+            <p class="text-pink-500 font-bold">
+                CONTACT US
+            </p>
 
-            Let's Talk Beauty 💌
+            <h2 class="text-4xl font-extrabold mt-3">
+                Let's Talk Beauty 💌
+            </h2>
 
-        </h2>
+            <p class="text-gray-500 mt-4">
+                Have a question? Send us a message.
+            </p>
 
-        <p class="text-gray-500 mt-4">
-            Have a question? We'd love to hear from you.
-        </p>
+        </div>
 
 
-        <div class="grid md:grid-cols-2
-                    gap-5 mt-10">
+        <div class="grid md:grid-cols-2 gap-5 mt-10">
 
             <input type="text"
                    placeholder="Your Name"
                    class="px-5 py-4
                           rounded-2xl
-                          border
-                          border-pink-200
+                          border border-pink-200
                           outline-none
                           focus:ring-2
                           focus:ring-pink-400">
@@ -976,8 +796,7 @@
                    placeholder="Your Email"
                    class="px-5 py-4
                           rounded-2xl
-                          border
-                          border-purple-200
+                          border border-purple-200
                           outline-none
                           focus:ring-2
                           focus:ring-purple-400">
@@ -990,29 +809,31 @@
                   class="w-full mt-5
                          px-5 py-4
                          rounded-2xl
-                         border
-                         border-pink-200
+                         border border-pink-200
                          outline-none
                          focus:ring-2
-                         focus:ring-pink-400">
-        </textarea>
+                         focus:ring-pink-400"></textarea>
 
 
-        <button class="mt-6
-                       px-10 py-4
-                       rounded-full
-                       text-white
-                       font-bold
-                       bg-gradient-to-r
-                       from-pink-500
-                       to-purple-600
-                       shadow-lg
-                       hover:scale-105
-                       transition">
+        <div class="text-center">
 
-            Send Message 💖
+            <button class="mt-6
+                           px-10 py-4
+                           rounded-full
+                           text-white
+                           font-bold
+                           bg-gradient-to-r
+                           from-pink-500
+                           to-purple-600
+                           shadow-lg
+                           hover:scale-105
+                           transition">
 
-        </button>
+                Send Message 💖
+
+            </button>
+
+        </div>
 
     </div>
 
@@ -1024,16 +845,14 @@
 
 <footer class="bg-gray-950 text-gray-300">
 
-    <div class="max-w-7xl
-                mx-auto px-6 py-12
-                grid md:grid-cols-3
-                gap-10">
+    <div class="max-w-7xl mx-auto
+                px-6 py-12
+                grid md:grid-cols-3 gap-10">
+
 
         <div>
 
-            <h2 class="text-2xl
-                       font-extrabold
-                       text-white">
+            <h2 class="text-2xl font-extrabold text-white">
 
                 🌸 Bloom
                 <span class="text-pink-400">
@@ -1042,9 +861,7 @@
 
             </h2>
 
-            <p class="mt-4
-                      text-sm
-                      leading-6">
+            <p class="mt-4 text-sm leading-6">
 
                 Your beauty.
                 Your style.
@@ -1057,11 +874,8 @@
 
         <div>
 
-            <h3 class="font-bold
-                       text-white">
-
+            <h3 class="font-bold text-white">
                 Quick Links
-
             </h3>
 
             <div class="mt-4 space-y-3">
@@ -1099,35 +913,29 @@
 
             <div class="flex gap-3 mt-5">
 
-                <button class="w-11 h-11
-                               rounded-full
-                               bg-pink-500
-                               hover:scale-110
-                               transition">
-
+                <div class="w-11 h-11
+                            rounded-full
+                            bg-pink-500
+                            flex items-center
+                            justify-center">
                     📷
+                </div>
 
-                </button>
-
-                <button class="w-11 h-11
-                               rounded-full
-                               bg-purple-500
-                               hover:scale-110
-                               transition">
-
+                <div class="w-11 h-11
+                            rounded-full
+                            bg-purple-500
+                            flex items-center
+                            justify-center">
                     💬
+                </div>
 
-                </button>
-
-                <button class="w-11 h-11
-                               rounded-full
-                               bg-rose-500
-                               hover:scale-110
-                               transition">
-
+                <div class="w-11 h-11
+                            rounded-full
+                            bg-rose-500
+                            flex items-center
+                            justify-center">
                     ▶️
-
-                </button>
+                </div>
 
             </div>
 
@@ -1136,14 +944,11 @@
     </div>
 
 
-    <div class="border-t
-                border-gray-800
-                text-center
-                py-5
-                text-sm">
+    <div class="border-t border-gray-800
+                text-center py-5 text-sm">
 
-        © 2026 Bloom & Beauty.
-        Made with 💖
+        © 2026 Bloom & Beauty
+        • Made with 💖
 
     </div>
 
