@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Bloom & Beauty | Beauty</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+
+    @keyframes float {
+
+      0%,100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+
+    }
+
+    .float {
+      animation: float 4s ease-in-out infinite;
+    }
+
+  </style>
+
+</head>
+
+
+<body class="bg-[#fff9fb] text-[#3b2932]">
+
+
+<!-- NAVBAR -->
+
+<nav class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-xl border-b border-pink-100">
+
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <a href="index.html"
+       class="text-2xl font-bold text-[#c85a7d]">
+
+      Bloom <span class="text-[#e59ab2]">&</span> Beauty 🌷
+
+    </a>
+
+
+    <div class="hidden md:flex gap-8">
+
+      <a href="index.html" class="hover:text-[#c85a7d]">
+        Home
+      </a>
+
+      <a href="fashion.html" class="hover:text-[#c85a7d]">
+        Fashion
+      </a>
+
+      <a href="beauty.html" class="text-[#c85a7d]">
+        Beauty
+      </a>
+
+      <a href="lifestyle.html" class="hover:text-[#c85a7d]">
+        Lifestyle
+      </a>
+
+      <a href="contact.html" class="hover:text-[#c85a7d]">
+        Contact
+      </a>
+
+    </div>
+
+  </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="pt-32 pb-20">
+
+  <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+
+    <div>
+
+      <p class="text-[#c85a7d] font-semibold">
+        BEAUTY & SELF CARE
+      </p>
+
+      <h1 class="text-5xl md:text-6xl font-bold mt-4">
+
+        Glow With
+        <span class="text-[#c85a7d]">
+          Confidence
+        </span>
+        ✨
+
+      </h1>
+
+      <p class="text-gray-600 text-lg mt-6 leading-8">
+
+        Take a little time for yourself. Discover simple,
+        healthy and enjoyable self-care inspiration.
+
+      </p>
+
+    </div>
+
+
+    <div class="flex justify-center float">
+
+      <div class="w-80 h-80 rounded-full bg-gradient-to-br from-pink-200 to-purple-100 flex items-center justify-center shadow-2xl shadow-pink-200">
+
+        <span class="text-9xl">
+          💄
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- BEAUTY CARDS -->
+
+<section class="py-20 bg-white">
+
+  <div class="max-w-7xl mx-auto px-6">
+
+    <div class="text-center mb-14">
+
+      <p class="text-[#c85a7d] font-semibold">
+        BEAUTY CORNER
+      </p>
+
+      <h2 class="text-4xl font-bold mt-3">
+        Little Self-Care Ideas 💕
+      </h2>
+
+    </div>
+
+
+    <div class="grid md:grid-cols-3 gap-8">
+
+
+      <div class="p-8 bg-[#fff5f8] rounded-[30px] border border-pink-100 hover:-translate-y-3 transition">
+
+        <div class="text-6xl">
+          🧴
+        </div>
+
+        <h3 class="text-2xl font-bold mt-6">
+          Skincare
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+          Keep your routine simple, comfortable and consistent.
+        </p>
+
+      </div>
+
+
+      <div class="p-8 bg-[#fff5f8] rounded-[30px] border border-pink-100 hover:-translate-y-3 transition">
+
+        <div class="text-6xl">
+          💆‍♀️
+        </div>
+
+        <h3 class="text-2xl font-bold mt-6">
+          Relaxation
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+          Make time to relax and enjoy peaceful moments.
+        </p>
+
+      </div>
+
+
+      <div class="p-8 bg-[#fff5f8] rounded-[30px] border border-pink-100 hover:-translate-y-3 transition">
+
+        <div class="text-6xl">
+          🌸
+        </div>
+
+        <h3 class="text-2xl font-bold mt-6">
+          Natural Glow
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+          Focus on healthy habits that help you feel your best.
+        </p>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<footer class="bg-[#291d23] text-white py-8 text-center">
+
+  <h2 class="text-xl font-bold text-pink-300">
+    Bloom & Beauty 🌷
+  </h2>
+
+  <p class="text-gray-500 mt-3">
+    © 2026 Bloom & Beauty
+  </p>
+
+</footer>
+
+</body>
+</html>
